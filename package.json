@@ -1,0 +1,11 @@
+{
+  "name": "baari",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": "^24.3.0"
+  }
+}
